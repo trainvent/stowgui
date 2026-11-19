@@ -32,6 +32,15 @@ const de: Dictionary = {
   },
   buy: `Für ${PRICE} kaufen`,
   downloadFree: "Kostenlos laden",
+  appMock: {
+    nav: ["Pakete", "Kandidaten", "Einstellungen"],
+    changeFolder: "Ordner wechseln",
+    columns: { package: "Paket", status: "Status" },
+    linked: "Verknüpft",
+    notLinked: "Nicht verknüpft",
+    link: "Verknüpfen",
+    unlink: "Trennen",
+  },
   hero: {
     titleStart: "Deine Dotfiles,",
     titleAccent: "sichtbar.",

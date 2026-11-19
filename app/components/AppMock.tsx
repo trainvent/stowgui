@@ -1,17 +1,8 @@
+import type { Dictionary } from "@/dictionaries";
 import { ChevronRight, CircleCheck, CircleDashed, Ellipsis, Minus, Square, X } from "lucide-react";
 
-// The app's own UI is English-only, so the mock shows its real labels in every locale.
-const APP = {
-  name: "StowGUI",
-  nav: ["Packages", "Candidates", "Settings"],
-  folder: "~/dotfiles",
-  changeFolder: "Change folder",
-  columns: { package: "Package", status: "Status" },
-  linked: "Linked",
-  notLinked: "Not linked",
-  link: "Link",
-  unlink: "Unlink",
-};
+const APP_NAME = "StowGUI";
+const FOLDER = "~/dotfiles";
 
 const PACKAGES = [
   { name: "agents", linked: true },
@@ -42,15 +33,15 @@ function FolderAddIcon() {
   );
 }
 
-export default function AppMock() {
-  const [current, ...otherNav] = APP.nav;
+export default function AppMock({ text }: { text: Dictionary["appMock"] }) {
+  const [current, ...otherNav] = text.nav;
   return (
     <div className="app-mock" aria-hidden="true">
       <div className="app-mock-titlebar">
         <span className="app-mock-title">
           {/* eslint-disable-next-line @next/next/no-img-element -- static export, no image optimisation */}
           <img src="/icon.png" alt="" width={18} height={18} />
-          {APP.name}
+          {APP_NAME}
         </span>
         <span className="app-mock-controls">
           <Minus size={ICON_SIZE} />
@@ -67,10 +58,10 @@ export default function AppMock() {
           <div className="app-mock-head">
             <div>
               <div className="app-mock-heading">{current}</div>
-              <div className="app-mock-path">{APP.folder}</div>
+              <div className="app-mock-path">{FOLDER}</div>
             </div>
             <div className="app-mock-tools">
-              <span className="app-mock-button">{APP.changeFolder}</span>
+              <span className="app-mock-button">{text.changeFolder}</span>
               <span className="app-mock-button icon"><FileAddIcon /></span>
               <span className="app-mock-button icon"><FolderAddIcon /></span>
             </div>
@@ -80,8 +71,8 @@ export default function AppMock() {
               <tr>
                 <th><span className="app-mock-check" /></th>
                 <th />
-                <th>{APP.columns.package}</th>
-                <th>{APP.columns.status}</th>
+                <th>{text.columns.package}</th>
+                <th>{text.columns.status}</th>
                 <th colSpan={2} />
               </tr>
             </thead>
@@ -94,10 +85,10 @@ export default function AppMock() {
                   <td>
                     <span className="app-mock-status">
                       {linked ? <CircleCheck size={ICON_SIZE} /> : <CircleDashed size={ICON_SIZE} />}
-                      {linked ? APP.linked : APP.notLinked}
+                      {linked ? text.linked : text.notLinked}
                     </span>
                   </td>
-                  <td className="app-mock-action"><span className="app-mock-button">{linked ? APP.unlink : APP.link}</span></td>
+                  <td className="app-mock-action"><span className="app-mock-button">{linked ? text.unlink : text.link}</span></td>
                   <td className="app-mock-dim"><Ellipsis size={ICON_SIZE} /></td>
                 </tr>
               ))}

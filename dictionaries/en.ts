@@ -33,6 +33,16 @@ const en = {
   },
   buy: `Buy for ${PRICE}`,
   downloadFree: "Download free",
+  // The app's own labels, so the preview matches the app in this language.
+  appMock: {
+    nav: ["Packages", "Candidates", "Settings"],
+    changeFolder: "Change folder",
+    columns: { package: "Package", status: "Status" },
+    linked: "Linked",
+    notLinked: "Not linked",
+    link: "Link",
+    unlink: "Unlink",
+  },
   hero: {
     titleStart: "Your dotfiles,",
     titleAccent: "visible.",

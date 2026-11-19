@@ -31,7 +31,7 @@ export default async function Home(props: LangParams) {
               </Button>
             </div>
           </div>
-          <AppMock />
+          <AppMock text={dict.appMock} />
         </section>
 
         <section id="features">
