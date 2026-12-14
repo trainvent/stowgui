@@ -15,11 +15,11 @@
     "sandbox:deploy": "wrangler deploy --config wrangler.sandbox.toml --secrets-file .wrangler/sandbox/secrets.json"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "5.20261117.1",
-    "@types/node": "^26.6.6",
-    "miniflare": "5.20261109.0-beta",
+    "@cloudflare/workers-types": "5.20261211.1",
+    "@types/node": "26.6.12",
+    "miniflare": "5.20261208.1",
     "typescript": "7.0.2",
-    "vitest": "5.1.0",
-    "wrangler": "4.164.0"
+    "vitest": "5.1.2",
+    "wrangler": "4.173.1"
   }
 }
