@@ -30,7 +30,10 @@ main { flex: 1; padding-inline: var(--inset); }
   place-items: center;
   position: relative;
 }
-.checkout-loading .arc-triangle-spinner { --spinner-size: var(--checkout-loader-size); }
+.checkout-loading .arc-triangle-spinner {
+  --spinner-size: var(--checkout-loader-size);
+  color: var(--accent-9);
+}
 .checkout-loading-fallback {
   position: absolute;
   bottom: var(--gutter);
