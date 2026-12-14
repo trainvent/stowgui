@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/config";
 import { locales, localePath } from "@/lib/i18n";
+import { pageLanguages } from "@/lib/metadata";
 
 export const dynamic = "force-static";
 
@@ -10,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return PATHS.flatMap((path) =>
     locales.map((locale) => ({
       url: `${SITE_URL}${localePath(locale, path)}`,
-      alternates: { languages: Object.fromEntries(locales.map((l) => [l, `${SITE_URL}${localePath(l, path)}`])) },
+      alternates: { languages: pageLanguages(path) },
     })),
   );
 }
