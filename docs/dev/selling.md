@@ -6,7 +6,7 @@ provides the product, licence and support.
 
 ## Flow
 
-1. Website Buy button → Stripe Payment Link (hosted checkout). The app opens `/en/buy/` or `/de/buy/`; these static pages use an immediate HTML refresh to the same configured `PAYMENT_LINK` and retain the existing purchase button as a fallback. The entry pages are excluded from indexing and the sitemap.
+1. Website Buy button → Stripe Payment Link (hosted checkout). The app opens `/en/buy/` or `/de/buy/`; these static pages use an immediate HTML refresh to the same configured `PAYMENT_LINK`, showing a centered Arcubic loader while checkout opens. The existing purchase button appears after eight seconds as a fallback. The entry pages are excluded from indexing and the sitemap.
 2. After payment Stripe redirects to `https://stowgui.com/buy/success/`, which forwards to the visitor's language.
 3. Stripe sends `checkout.session.completed` to the Worker (`POST /stripe/webhook`). The Worker signs a license key, stores it in D1 and emails it via Resend. If the email fails, the Worker returns an error and Stripe's retry sends it.
 4. `charge.refunded` (full refund) and `charge.dispute.closed` with status `lost` revoke the key. Open disputes, wins and closed inquiries keep access. The app sees revocation at its next activation/check-in. An offline installation can use its existing token until its signed 30-day expiry. If a loss is later overturned, support must check payment and any independent refund/termination before restoring access; never clear revocation solely on a won-dispute or funds-reinstated event. Existing historical revocations are not automatically changed.

@@ -32,6 +32,7 @@ const en = {
     lostKey: "Lost your key?",
   },
   buy: `Buy for ${PRICE}`,
+  checkoutLoading: "Opening checkout",
   downloadFree: "Download free",
   // The app's own labels, so the preview matches the app in this language.
   appMock: {

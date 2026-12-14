@@ -22,6 +22,24 @@ a:hover { color: var(--arc-text-link-hover); }
 .page { min-height: 100vh; display: flex; flex-direction: column; }
 main { flex: 1; padding-inline: var(--inset); }
 
+.checkout-loading {
+  --checkout-loader-size: 64px;
+  --checkout-fallback-delay: 8s;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+.checkout-loading .arc-triangle-spinner { --spinner-size: var(--checkout-loader-size); }
+.checkout-loading-fallback {
+  position: absolute;
+  bottom: var(--gutter);
+  visibility: hidden;
+  animation: checkout-fallback-reveal 0s var(--checkout-fallback-delay) forwards;
+}
+.page:has(> .checkout-loading) > .site-footer { display: none; }
+@keyframes checkout-fallback-reveal { to { visibility: visible; } }
+
 /* Header and footer */
 .site-header { position: sticky; top: 0; z-index: 10; height: var(--header-height); display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-inline: var(--inset); border-bottom: 1px solid var(--gray-6); background: color-mix(in srgb, var(--color-background) var(--header-opacity), transparent); backdrop-filter: blur(var(--header-blur)); }
 .wordmark { font: 400 22px var(--font-ui); color: var(--gray-12); text-decoration: none; margin: 0; }

@@ -31,6 +31,7 @@ const de: Dictionary = {
     lostKey: "Schlüssel verloren?",
   },
   buy: `Für ${PRICE} kaufen`,
+  checkoutLoading: "Kasse wird geöffnet",
   downloadFree: "Kostenlos laden",
   appMock: {
     nav: ["Pakete", "Kandidaten", "Einstellungen"],
