@@ -26,4 +26,4 @@ to modify the application. Rights granted by mandatory law remain unaffected.
 Third-party components remain subject to their own licenses; this license does
 not restrict those rights. All other rights in StowGUI are reserved.
 
-Contact: support@trainvent.com
+Contact: info@trainvent.com
