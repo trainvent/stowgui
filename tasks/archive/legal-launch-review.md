@@ -108,7 +108,7 @@ be enabled for this existing account?
 - Worker type checking and all 34 tests pass, including local D1 integration.
 - Website production build, type checking, lint and legal-attachment freshness pass.
 - Local checkout smoke passes through the Resend request capture: signed purchase event, exact consent, PDF checksums, activation and full-refund revocation. No real email/payment is sent by this check.
-- All nine rendered pages of the four updated PDFs were inspected. Copies are in `~/Dokumente/Agents/stowgui/legal/`.
+- All nine rendered pages of the four updated PDFs were inspected. Copies are in `~/Dokumente/Agenten/stowgui/legal/`.
 - Resend domain verified, restricted key installed, provider delivery and received attachment hashes passed. Worker code version `8c48b0aa-d749-4ac9-a13f-28ef3f92b5a0`; removing the obsolete Brevo binding produced active version `474b668b-70f8-472e-9c60-7fce47b17466`. The original cutover did not push the website or enable sales. The privacy-only website publication was subsequently authorized and verified as recorded above; sales remain disabled.
 - The first recovery request 16 seconds after deployment still produced a Brevo message with old PDFs. Cloudflare reported the new version and its downloaded script contained Resend and no Brevo sender. The repeat after the normal five-minute resend cooldown reached Resend correctly. Rollout propagation is the likely explanation; no source workaround was applied.
 

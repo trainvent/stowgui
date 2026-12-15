@@ -8,7 +8,7 @@ rewrite or legally review the texts.
 
 Run `npm run legal:generate` with Python, ReportLab 4.4.9 and DejaVu Sans fonts
 installed. Set `PDF_PYTHON` to the required Python executable when needed. By
-default, review copies go to `~/Dokumente/Agents/stowgui/legal/`. The Worker imports
+default, review copies go to `~/Dokumente/Agenten/stowgui/legal/`. The Worker imports
 base64 attachments from `worker/src/legal/attachments.json`, so no external
 fetch is needed to attach them. `manifest.json` records the source, generator
 and PDF SHA-256 values. Commit both generated files with changes to legal copy.

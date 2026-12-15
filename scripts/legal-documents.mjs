@@ -7,7 +7,7 @@ import ts from 'typescript';
 import { createHash } from 'node:crypto';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const output = resolve(process.argv.slice(2).find(arg => arg !== '--check') ?? `${process.env.HOME}/Dokumente/Agents/stowgui/legal`);
+const output = resolve(process.argv.slice(2).find(arg => arg !== '--check') ?? `${process.env.HOME}/Dokumente/Agenten/stowgui/legal`);
 const python = process.env.PDF_PYTHON ?? 'python3';
 const modules = new Map();
 function load(path) {
