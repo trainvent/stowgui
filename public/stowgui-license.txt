@@ -1,0 +1,29 @@
+StowGUI distribution license
+Revision: 15 December 2026
+
+Copyright (c) 2026 Trainvent, owner Leon Marquardt.
+
+StowGUI is proprietary software. Trainvent grants everyone permission to
+download, copy and redistribute unmodified official StowGUI builds, including
+through software repositories, mirrors and offline media. This permission
+does not require purchasing a paid-feature license.
+
+Distributors may repackage an official build for installation and include
+repository metadata, launchers and dependency packages, provided the StowGUI
+application code, functionality and assets remain unmodified. Standard package
+processing, such as stripping debug symbols, is permitted. Keep this license and
+the included copyright and third-party notices with the distributed build.
+Do not represent third-party packaging as a release endorsed by Trainvent.
+
+Redistribution does not grant access to paid features. Users may use the
+features available without activation; paid features require a valid purchased
+license under the terms at https://stowgui.com/en/terms/.
+Do not include license keys, activation tokens or personal user data in a
+redistributed build.
+
+This permission does not grant rights to StowGUI's source code or permission
+to modify the application. Rights granted by mandatory law remain unaffected.
+Third-party components remain subject to their own licenses; this license does
+not restrict those rights. All other rights in StowGUI are reserved.
+
+Contact: support@trainvent.com

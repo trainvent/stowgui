@@ -2,7 +2,7 @@
 
 Source of [stowgui.com](https://stowgui.com): the product page, downloads and purchase flow for StowGUI, a desktop app for GNU Stow. The app itself is developed in a separate private repository.
 
-The homepage canonical and language-alternate metadata, app purchase-entry pages, and dependency maintenance notes were created or revised with AI assistance from OpenAI.
+The homepage canonical and language-alternate metadata, app purchase-entry pages, dependency maintenance notes, StowGUI distribution license and Flathub screenshot selection were created or revised with AI assistance from OpenAI.
 
 - `app/`, `dictionaries/`, `lib/` – the Next.js site (static export, English and German), styled with [Arcubic](https://github.com/trainvent/arcubic)
 - `worker/` – Cloudflare Worker that turns Stripe payments into license keys and emails them
