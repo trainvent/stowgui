@@ -6,6 +6,8 @@ export const MAX_COMPUTERS = 3;
 export const SUPPORT_EMAIL = "support@trainvent.com";
 export const REPO_URL = "https://github.com/trainvent/stowgui";
 export const RELEASES_URL = `${REPO_URL}/releases/latest`;
+export const SHOWCASE_URL = "https://youtu.be/F5KQw3rt2rY";
+export const SHOWCASE_POSTER = "/screenshots/showcase.png";
 export const GNU_STOW_URL = "https://www.gnu.org/software/stow/";
 
 export const PAYMENT_LINK = process.env.NEXT_PUBLIC_PAYMENT_LINK ?? "";

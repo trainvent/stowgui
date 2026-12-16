@@ -3,6 +3,7 @@ import Link from "next/link";
 import AppMock from "../components/AppMock";
 import BuyButton from "../components/BuyButton";
 import SiteHeader from "../components/SiteHeader";
+import ShowcaseVideo from "../components/ShowcaseVideo";
 import { localePath } from "@/lib/i18n";
 import { pageMetadata } from "@/lib/metadata";
 import { resolveLang, type LangParams } from "@/lib/params";
@@ -33,6 +34,8 @@ export default async function Home(props: LangParams) {
           </div>
           <AppMock text={dict.appMock} />
         </section>
+
+        <ShowcaseVideo text={dict.demo} />
 
         <section id="features">
           <h2>{dict.features.title}</h2>

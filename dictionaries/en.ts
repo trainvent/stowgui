@@ -49,6 +49,12 @@ const en = {
     titleAccent: "visible.",
     lead: "A friendly desktop app for GNU Stow. See every package, preview every link, and never overwrite a file by accident.",
   },
+  demo: {
+    title: "StowGUI in action",
+    watch: "Watch on YouTube · 58 s",
+    previewAlt: "Linked StowGUI packages between the home and Stow directory trees",
+    caption: "From existing scripts and settings to linked packages, with working copies when needed.",
+  },
   features: {
     title: "Why StowGUI",
     items: [

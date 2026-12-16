@@ -47,6 +47,12 @@ const de: Dictionary = {
     titleAccent: "sichtbar.",
     lead: "Eine freundliche Desktop-App für GNU Stow. Sieh jedes Paket, prüfe jede Verknüpfung vorab und überschreibe nie versehentlich eine Datei.",
   },
+  demo: {
+    title: "StowGUI in Aktion",
+    watch: "Auf YouTube ansehen · 58 s",
+    previewAlt: "Verknüpfte StowGUI-Pakete zwischen den Verzeichnisbäumen von Home und Stow",
+    caption: "Von vorhandenen Dateien zu verknüpften Paketen, mit Kopien bei Bedarf. Video auf Englisch.",
+  },
   features: {
     title: "Warum StowGUI",
     items: [
